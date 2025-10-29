@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #b1 {
+        height: 300x;
+        width: 250px;
+        margin: 200px;
+        padding: 20px;
+        border: 1px solid black;
+        border-radius: 10%;
+        background-color: rgb(183, 231, 240);
+        color: darksalmon;
+        text-align: center;
+        justify-content: center;
+      }
+      h2 {
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="b1">
+      <h2>ELIGIBLITY TO VOTE</h2>
+      <input type="text" name="" id="name" placeholder="Enter your name" />
+      <br />
+      <input type="number" name="" id="age" placeholder="Enter your age" />
+      <br />
+      <button onclick="vote()">Submit</button>
+      <br />
+      <p id="result"></p>
+
+      <script>
+        function vote() {
+          var name = document.getElementById("name").value;
+          var age = document.getElementById("age").value;
+          var result = document.getElementById("result");
+          // alert("name");
+          if (age > 18) {
+            result.innerHTML = "Eligible to vote";
+          } else {
+            result.innerHTML = "Not Eligible to vote";
+          }
+        }
+      </script>
+
+      <a href="love calc.html">if eligible to vote </a>
+    </div>
+  </body>
+</html>
